@@ -1,0 +1,7 @@
+[project]
+name = "android-shell"
+version = "1.0.0"
+dependencies = ["typer[all]"]
+
+[project.scripts]
+android-shell = "android_shell.cli:app"
